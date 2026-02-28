@@ -1,0 +1,21 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "69a2765d0082f39a3a37cda3",
+  "agent_type": "sub-agent",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "seo_score": "number",
+    "readability_score": "number",
+    "readability_grade": "string",
+    "primary_keywords": "string",
+    "secondary_keywords": "string",
+    "keyword_density": "string",
+    "meta_description": "string",
+    "heading_analysis": "string",
+    "optimization_suggestions": "string",
+    "optimized_content": "string",
+    "top_priorities": "string",
+    "content_gaps": "string"
+  }
+}

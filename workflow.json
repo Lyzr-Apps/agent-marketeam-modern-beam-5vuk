@@ -1,0 +1,93 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Brief",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "Marketing Content Manager",
+        "nodeCategory": "agent",
+        "agent_id": "69a27672d6fa89687c20af4e",
+        "agent_type": "manager"
+      },
+      {
+        "id": "writer_agent",
+        "type": "Agent",
+        "label": "Content Writer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2765dd56a3c78b8262a26",
+        "agent_type": "sub-agent"
+      },
+      {
+        "id": "seo_agent",
+        "type": "Agent",
+        "label": "SEO Analyst Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a2765d0082f39a3a37cda3",
+        "agent_type": "sub-agent"
+      },
+      {
+        "id": "graphics_agent",
+        "type": "Agent",
+        "label": "Graphics Generator Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a27683d6fa89687c20af50",
+        "agent_type": "independent",
+        "has_image_output": true
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Marketing Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {"source": "input_node", "target": "manager_agent"},
+      {"source": "manager_agent", "target": "writer_agent"},
+      {"source": "manager_agent", "target": "seo_agent"},
+      {"source": "writer_agent", "target": "output_node"},
+      {"source": "seo_agent", "target": "output_node"},
+      {"source": "input_node", "target": "graphics_agent"},
+      {"source": "graphics_agent", "target": "output_node"}
+    ]
+  },
+  "agents": {
+    "marketing_content_manager": {
+      "agent_id": "69a27672d6fa89687c20af4e",
+      "name": "Marketing Content Manager",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": ["69a2765dd56a3c78b8262a26", "69a2765d0082f39a3a37cda3"]
+    },
+    "content_writer": {
+      "agent_id": "69a2765dd56a3c78b8262a26",
+      "name": "Content Writer Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "seo_analyst": {
+      "agent_id": "69a2765d0082f39a3a37cda3",
+      "name": "SEO Analyst Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "graphics_generator": {
+      "agent_id": "69a27683d6fa89687c20af50",
+      "name": "Graphics Generator Agent",
+      "type": "independent",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "has_image_output": true,
+      "image_output_config": {"model": "dall-e-3"}
+    }
+  }
+}

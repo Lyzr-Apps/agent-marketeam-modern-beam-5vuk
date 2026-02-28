@@ -1,0 +1,13 @@
+{
+  "agent_name": "Graphics Generator Agent",
+  "agent_id": "69a27683d6fa89687c20af50",
+  "agent_type": "independent",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "module_outputs_note": "Images are delivered via module_outputs.artifact_files array with file_url entries",
+  "response_schema": {
+    "image_description": "string",
+    "usage_suggestions": "string",
+    "visual_style": "string"
+  }
+}

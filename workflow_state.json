@@ -1,0 +1,21 @@
+{
+  "agents": {
+    "marketing_content_manager": {
+      "agent_id": "69a27672d6fa89687c20af4e",
+      "type": "manager"
+    },
+    "content_writer": {
+      "agent_id": "69a2765dd56a3c78b8262a26",
+      "type": "sub-agent"
+    },
+    "seo_analyst": {
+      "agent_id": "69a2765d0082f39a3a37cda3",
+      "type": "sub-agent"
+    },
+    "graphics_generator": {
+      "agent_id": "69a27683d6fa89687c20af50",
+      "type": "independent",
+      "has_image_output": true
+    }
+  }
+}

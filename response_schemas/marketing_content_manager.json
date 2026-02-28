@@ -1,0 +1,26 @@
+{
+  "agent_name": "Marketing Content Manager",
+  "agent_id": "69a27672d6fa89687c20af4e",
+  "agent_type": "manager",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "headline": "string",
+    "content": "string",
+    "content_type": "string",
+    "tone": "string",
+    "word_count": "number",
+    "seo_score": "number",
+    "readability_score": "number",
+    "readability_grade": "string",
+    "primary_keywords": "string",
+    "secondary_keywords": "string",
+    "keyword_density": "string",
+    "meta_description": "string",
+    "heading_analysis": "string",
+    "optimization_suggestions": "string",
+    "top_priorities": "string",
+    "cta": "string",
+    "hashtags": "string"
+  }
+}
